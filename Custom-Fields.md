@@ -6,4 +6,4 @@ The title custom field appears in the About Us, Contact Us and Partners page.
 
 # Paragraph 
 
-The custom field appears in the About Us, Contact Us.
+The custom field appears in the About Us, Contact Us page.
