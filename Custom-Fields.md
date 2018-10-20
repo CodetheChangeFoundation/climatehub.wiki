@@ -2,5 +2,5 @@
 
 # Title 
 
-The title custom field appears in the About Us, Contact Us and Partners page, the paragraph custom field does not appear in the latter. It can be edited through the Wordpress Admin page or in `/template-parts/title.php` and `/template-parts/paragraph.php`.
+The title custom field appears in the About Us, Contact Us and Partners page. It can be edited through the Wordpress Admin page or in `/template-parts/title.php`. To enable or disable the title, check the enable box in the WordPress admin page. 
 
