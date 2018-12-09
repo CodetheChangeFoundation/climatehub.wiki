@@ -1,0 +1,41 @@
+# Asset Map
+## Purpose
+
+## Design
+### Database Design
+### API Design
+### API Implementation and Endpoints
+### Frontend Design
+
+## Implementation Details and Dependencies
+* Used react with typescript
+* Inside the wordpress theme there is a new folder called assetmap which includes all the react files
+* D3
+
+## Getting Started
+> Note: development of the asset map is currently limited to Mac and Linux machines. Windows development is unsupported and there are currently no plans to fix this limitation.
+### Prerequisites
+1. Local installation of Wordpress
+2. Clone of `climatehub` repo inside Wordpress `themes` folder
+3. [Yarn package manager](yarnpkg.com/en/). Yarn recommended over npm for increased performance
+
+### Installation
+1. Go to the `climatehub/assetmap` folder and run `yarn` to install all dependencies
+2. Change files in the `assetmap/src` folder
+
+### Run Asset Map...
+**Standalone**
+1. Go to the `climatehub/assetmap` folder
+2. Run `yarn start`
+3. Go to `localhost:3000`
+
+**Inside Wordpress**
+1. Go to the `climatehub/assetmap` folder
+2. Run `yarn build`
+3. Login to Wordpress dashboard on local installation
+4. Create a new page called `Asset Map` with slug `asset-map`
+5. Go to `Asset Map` page on Wordpress site
+
+## Important Notes
+* All the build files created from running yarn build, are located inside `assetmap/build`. The wordpress template `page-asset-map.php` uses a hard-coded path to get the build files. This may or may not need to change when we deploy the asset map.
+* **DO NOT** add any custom css inside of the assetmap folder. If any custom css is needed, add it inside `climatehub/assets/css/climatehub.css`. Both `yarn start` and `yarn build` pick up the css from the `climatehub/assets/css/` folder. Bootstrap 4 is already included in this folder, so Bootstrap classes can be used without ant additional configuration.
