@@ -7,10 +7,13 @@
 ### API Implementation and Endpoints
 ### Frontend Design
 
-## Implementation Details and Dependencies
-* Used react with typescript
-* Inside the wordpress theme there is a new folder called assetmap which includes all the react files
-* D3
+## Tech Stack and Dependencies
+* Backend
+  * Database: AWS RDS
+  * API: AWS API Gateway + AWS Lambda
+* Frontend
+  * React with Typescript
+  * [D3: Data-Driven Documents](d3js.org)
 
 ## Getting Started
 > Note: development of the asset map is currently limited to Mac and Linux machines. Windows development is unsupported and there are currently no plans to fix this limitation. This is because of the `sed` command located in the `package.json` file. A manual change can be made in place of the `sed` command for builds on Windows to succeed.
