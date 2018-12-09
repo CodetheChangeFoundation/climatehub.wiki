@@ -21,6 +21,9 @@
 1. Local installation of Wordpress
 2. Clone of `climatehub` repo inside Wordpress `themes` folder
 3. [Yarn package manager](yarnpkg.com/en/). Yarn recommended over npm for increased performance
+    1. Node version: ???
+    2. Npm version: ???
+    3. Yarn version: ???
 
 ### Installation
 1. Go to the `climatehub/assetmap` folder and run `yarn` to install all dependencies
