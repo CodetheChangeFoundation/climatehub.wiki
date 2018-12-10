@@ -3,6 +3,7 @@
 
 ## Design
 ### Database Design
+![Asset Map ER Diagram](https://ibb.co/9cSpKfg)
 ### API Design
 ### API Implementation and Endpoints
 ### Frontend Design
