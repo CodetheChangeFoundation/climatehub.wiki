@@ -45,4 +45,4 @@
 
 ## Important Notes
 * All the build files created from running yarn build, are located inside `climatehub/assetmap/build`. The wordpress template `climatehub/page-asset-map.php` uses a hard-coded path to get the build files. This may or may not need to change when we deploy the asset map.
-* **DO NOT** add any custom css inside of the assetmap folder. If any custom css is needed, add it inside `climatehub/assets/css/climatehub.css`. Both `yarn start` and `yarn build` pick up the css from the `climatehub/assets/css/` folder. Bootstrap 4 is already included in this folder, so Bootstrap classes can be used without ant additional configuration.
+* **DO NOT** add any custom css inside of the assetmap folder. If any custom css is needed, add it inside `climatehub/assets/css/climatehub.css`. Both `yarn start` and `yarn build` pick up the css from the `climatehub/assets/css/` folder. Bootstrap 4 is already included in this folder, so Bootstrap classes can be used without any additional configuration.
