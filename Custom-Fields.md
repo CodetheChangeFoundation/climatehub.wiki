@@ -1,6 +1,7 @@
 ## Custom Fields used throughout the website (what they're used for and how to create more)
 
 Advanced Custom Fields is a WordPress plugin which allows you to add extra content fields to your WordPress edit screens. To install the custom field plugin visit https://www.advancedcustomfields.com/resources/getting-started-with-acf/#installation.
+
 To get started with a new custom field visit https://www.advancedcustomfields.com/resources/getting-started-with-acf/#the-basics.
 
 # Title 
