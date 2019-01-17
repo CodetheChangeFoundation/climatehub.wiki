@@ -14,8 +14,12 @@ Requires the fields 'enable home page title' and 'enable home page image'. Displ
 
 # Paragraph 
 
-Is reused throughout site. Displays a paragraph using the Wysiwyg Editor. 
+Is reused throughout the site. Displays a paragraph using the Wysiwyg Editor. 
 
 # Home Page Button
 
 The text and link for the home page button may be edited here.
+
+# Call To Action 
+
+This is a relatively flexible box for the blog page. Includes a required title and text box, as well as an optional button. The text that appears on the button and the link may be edited. 
