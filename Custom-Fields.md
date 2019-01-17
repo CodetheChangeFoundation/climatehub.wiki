@@ -20,6 +20,10 @@ Is reused throughout the site. Displays a paragraph using the Wysiwyg Editor.
 
 The text and link for the home page button may be edited here.
 
-# Call To Action 
+# Call To Action Box
 
 This is a relatively flexible box for the blog page. Includes a required title and text box, as well as an optional button. The text that appears on the button and the link may be edited. 
+
+# Blog About the Author
+
+This optional field sits at the bottom of the page and displays author name and a short message below.
