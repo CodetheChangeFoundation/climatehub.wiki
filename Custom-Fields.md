@@ -27,3 +27,7 @@ This is a relatively flexible box for the blog page. Includes a required title a
 # Blog About the Author
 
 This optional field sits at the bottom of the page and displays author name and a short message below.
+
+#Blog Page Call to Action Box
+
+This optional field can be replicated as many times as needed in the blog page. See https://www.advancedcustomfields.com/resources/repeater/ for more info.
