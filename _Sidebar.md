@@ -1,4 +1,4 @@
-### Admin Documentation
+**Admin Documentation**
 * Home Page
 * About Page
 * Partners Page
@@ -7,7 +7,7 @@
 * Blog Page
 * Asset Map
 
-### Developer Documentation
+**Developer Documentation**
 * Home Page
 * About Page
 * Partners Page
