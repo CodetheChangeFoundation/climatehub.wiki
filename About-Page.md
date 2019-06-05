@@ -1,5 +1,5 @@
 # About Page Customization
-To customize the homepage:
+To customize the about page:
 1. Login to the WordPress admin dashboard
 2. Navigate to "Pages" from the sidebar
 3. Select "About" page
