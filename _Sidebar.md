@@ -1,7 +1,7 @@
 **Admin Documentation**
 * [Home Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Home-Page)
 * [About Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/About-Page)
-* Partners Page
+* [Partners Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Partners-Page)
 * Story Page
 * Contact Page
 * Blog Page
