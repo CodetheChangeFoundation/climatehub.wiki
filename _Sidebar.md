@@ -6,6 +6,9 @@
 * Contact Page
 * Blog Page
 * Asset Map
+* Footer
+* Navigation Bar
+* 404 Page
 
 **Developer Documentation**
 * [Custom Fields](https://github.com/CodetheChangeFoundation/climatehub/wiki/Custom-Fields)
