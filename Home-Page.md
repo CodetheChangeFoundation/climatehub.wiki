@@ -25,4 +25,4 @@ To configure the homepage two column content area find the "Home Page Two Column
 To configure the homepage update boxes find the "Update Boxes" section. From here you can:
 1. enable or disable the update boxes
 2. change the title, paragraph, image and link for each update box
-> Note: maximum of 3 update boxes
+> _**Note**: maximum of 3 update boxes_
