@@ -8,10 +8,5 @@
 * Asset Map
 
 **Developer Documentation**
-* Home Page
-* About Page
-* Partners Page
-* Story Page
-* Contact Page
-* Blog Page
-* Asset Map
+* [Custom Fields](https://github.com/CodetheChangeFoundation/climatehub/wiki/Custom-Fields)
+* [Asset Map](https://github.com/CodetheChangeFoundation/climatehub/wiki/Asset-Map)
