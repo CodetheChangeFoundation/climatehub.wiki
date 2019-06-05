@@ -1,5 +1,5 @@
 **Admin Documentation**
-* Navigation Menu
+* [Navigation Menu](https://github.com/CodetheChangeFoundation/climatehub/wiki/Navigation-Menu)
 * [Home Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Home-Page)
 * [About Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/About-Page)
 * [Partners Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Partners-Page)
