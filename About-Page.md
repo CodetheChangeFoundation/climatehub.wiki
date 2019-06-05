@@ -15,7 +15,7 @@ To configure the page paragraph find the "Paragraph" section. From here you can:
 To configure the highlighted section find the "About Page highlighted Section" section. From here you can:
 1. enable or disable the highlighted section
 2. edit the title and content
-4. change the button link and text
+4. change the link and link text
 ## About Page Team Grid
 To configure the team grid find the "About Page Team Grid" section. From here you can:
 1. enable or disable the team grid
