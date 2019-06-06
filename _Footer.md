@@ -1,1 +1,1 @@
-UBC Climate Hub. Developed by Code the Change Foundation
+[UBC Climate Hub](https://ubcclimatehub.ca/). Developed by [Code the Change Foundation](http://codethechange.ca/)
