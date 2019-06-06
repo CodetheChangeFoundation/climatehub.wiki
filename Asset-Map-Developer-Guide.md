@@ -1,4 +1,4 @@
-# Asset Map
+# Asset Map Developer Guide
 ## Purpose
 
 ## Design
