@@ -80,7 +80,7 @@ To add, edit or delete posts, navigate to "Posts" from the sidebar. From here yo
 
 ### Edit an existing post
 1. Select the post you want to edit
-2. Edit content in the post, please refer to step 5 in the [Add a new post](#) section
+2. Edit content in the post, please refer to step 5 in the [Add a new post](https://github.com/CodetheChangeFoundation/climatehub/wiki/Blog-Page#add-a-new-post) section
 
 ### Delete an existing post
 1. Select the post you want to delete
