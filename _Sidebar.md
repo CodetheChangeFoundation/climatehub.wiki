@@ -3,7 +3,7 @@
 * [Home Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Home-Page)
 * [About Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/About-Page)
 * [Partners Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Partners-Page)
-* Projects Page
+* [Projects Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Projects-Page)
 * [Story Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Story-Page)
 * [Contact Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Contact-Page)
 * Blog Page
