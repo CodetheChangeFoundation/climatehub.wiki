@@ -7,7 +7,7 @@
 * [Story Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Story-Page)
 * [Contact Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Contact-Page)
 * Blog Page
-* Footer
+* [Footer](https://github.com/CodetheChangeFoundation/climatehub/wiki/Footer)
 * 404 Page
 * Asset Map
 
