@@ -14,7 +14,7 @@ To configure the page paragraph find the "Paragraph" section. From here you can:
 1. enable or disable the paragraph
 2. change the paragraph
 
-## Add, edit and delete posts
+## Add, Edit and Delete Posts
 To add, edit or delete posts, navigate to "Posts" from the sidebar. From here you can:
 ### Add a new post
 1. Click the "Add New" button (located at the top of the page)
