@@ -52,7 +52,7 @@ To add, edit or delete projects, navigate to "Posts" from the sidebar. From here
 #### Add a new project
 1. Click the "Add New" button (located at the top of the page)
 2. Add the `category` and `tags` to the post from the right-hand sidebar
-    1. The `category` and `tags` must match exactly what is configured in the `projects carousel`. See step 4 and 5 from the [Add a new carousel](#) section.
+    1. The `category` and `tags` must match exactly what is configured in the `projects carousel`. See step 4 and 5 from the [Add a new carousel](https://github.com/CodetheChangeFoundation/climatehub/wiki/Projects-Page#add-a-new-carousel) section.
 3. Add content to the project, please refer to the [blog page](#) to learn how
 
 #### Edit an existing project
