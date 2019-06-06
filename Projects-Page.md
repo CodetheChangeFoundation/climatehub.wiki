@@ -27,12 +27,12 @@ To add or delete carousels, find the "Projects Page Carousels" section. From her
 3. Enter a title
 4. Select a category
     * When a `category` is selected, only posts that belong to that category will be displayed in the carousel
-    * If the post belongs to multiple categories, it will not be displayed
+    * **If the post belongs to multiple categories, it will not be displayed**
 5. Filter by tags
     * `Tags` are used to further filter the posts that are shown in the carousel
     * When `tags` are selected, only posts that have those tags will be displayed in the carousel
-    * If the post belongs to tags that are not selected, it will not be displayed
     * If no `tags` are selected, all posts that belong to the `category` will be displayed
+    * **If the post belongs to tags that are not selected, it will not be displayed**
 
 > #### Creating a new category or tag
 > You may need to create a new category or tag to add more carousels or add additional filters to existing ones
