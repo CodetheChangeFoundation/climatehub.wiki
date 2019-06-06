@@ -9,7 +9,7 @@
 * [Blog Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/Blog-Page)
 * [Footer](https://github.com/CodetheChangeFoundation/climatehub/wiki/Footer)
 * [404 Page](https://github.com/CodetheChangeFoundation/climatehub/wiki/404-Page)
-* Asset Map
+* [Asset Map](https://github.com/CodetheChangeFoundation/climatehub/wiki/Asset-Map)
 
 **Developer Documentation**
 * [Custom Fields](https://github.com/CodetheChangeFoundation/climatehub/wiki/Custom-Fields)
