@@ -15,4 +15,4 @@
 
 ### Developer Documentation
 * [Custom Fields](https://github.com/CodetheChangeFoundation/climatehub/wiki/Custom-Fields)
-* [Asset Map](https://github.com/CodetheChangeFoundation/climatehub/wiki/Asset-Map)
+* [Asset Map Developer Guide](https://github.com/CodetheChangeFoundation/climatehub/wiki/Asset-Map-Developer-Guide)
