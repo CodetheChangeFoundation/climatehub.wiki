@@ -58,7 +58,7 @@ To add, edit or delete projects, navigate to "Posts" from the sidebar. From here
 #### Edit an existing project
 1. Select the project you want to edit
 2. Edit content in the project, please refer to the [blog page](#) to learn how
-3. To change which carousel the project appears in, change the `category` and `tags` to match exactly what is configured in the `projects carousel`
+3. To change which carousel the project appears in, change the `category` and `tags` to match exactly what is configured in the `projects carousel`. See step 4 and 5 from the [Add a new carousel](https://github.com/CodetheChangeFoundation/climatehub/wiki/Projects-Page#add-a-new-carousel) section.
 
 #### Delete an existing project
 1. Select the project you want to delete
