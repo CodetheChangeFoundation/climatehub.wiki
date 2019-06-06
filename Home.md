@@ -1,1 +1,1 @@
-Welcome to the climatehub wiki!
+Welcome to the climatehub wiki! See the sidebar for administrator and developer documentation.
