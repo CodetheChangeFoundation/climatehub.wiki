@@ -1,3 +1,9 @@
+# Blog Page Configuration
+To configure the blog page:
+1. Login to the WordPress admin dashboard
+2. Navigate to "Settings > Reading" from the sidebar
+3. From the posts page dropdown, select the "Blog" page
+
 # Blog Page Customization
 To customize the blog page:
 1. Login to the WordPress admin dashboard
