@@ -5,7 +5,7 @@ To customize the navigation menu:
 3. Select "Menus" from the sidebar
 ## Adding Menu Items
 To add a new menu item:
-1. Select `Pages`, `Posts`, `Custom Links` or `Categories` fro the left-hand sidebar
+1. Select `Pages`, `Posts`, `Custom Links` or `Categories` from the left-hand sidebar
 2. Select a page, post, category or enter a custom link
 3. Click "Add to Menu"
 
