@@ -3,7 +3,7 @@
 
 ## Design
 ### Database Design
-![Asset Map ER Diagram](https://i.imgur.com/b8Iixvk.png)
+![Climate_Hub-Asset_Map-Schema](https://user-images.githubusercontent.com/26951973/67644639-6e653500-f8e0-11e9-92f2-b70360d70ea6.png)
 ### API Design
 ### API Implementation and Endpoints
 ### Frontend Design
