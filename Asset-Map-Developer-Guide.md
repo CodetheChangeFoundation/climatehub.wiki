@@ -7,11 +7,14 @@
 ### API Design
 ### API Implementation and Endpoints
 ### Frontend Design
+* [Figma Link for Asset Map Mockup](https://www.figma.com/proto/5XeQZbS2dYTOBpZ8V3asGp/Climate-Hub-2.0?node-id=1309%3A0&scaling=scale-down-width)
 
 ## Tech Stack and Dependencies
 * Backend
   * Database: AWS RDS
-  * API: AWS API Gateway + AWS Lambda
+  * API
+    * Option 1: AWS API Gateway + AWS Lambda
+    * Option 2: ACF Pro + Custom Post Types
 * Frontend
   * React with Typescript
   * [D3: Data-Driven Documents](d3js.org)
