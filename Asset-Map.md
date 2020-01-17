@@ -19,7 +19,7 @@ To import data for a custom post type:
 3. Attach the file to the appropriate field. Alternatively, select a file from the Wordpress Media Library.
 4. After all the files are attached, select the update button. Depending on the amount of data, this may take up to a couple of minutes.
 
-If a file is attached to the field for a post type, selecting Update will delete all the existing posts for that post type and create a new post for every 
+If a file is attached to the field for a post type, selecting Update will delete all the existing posts for that post type and create a new post for every row in the data file.
 
 ### Import File Format
 
